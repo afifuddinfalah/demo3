@@ -81,7 +81,7 @@ class LaundryView extends GetView<LaundryController> {
           FloatingActionButton.extended(
             heroTag: 'dio',
             onPressed: controller.fetchDataDio,
-            label: const Text('Lihat order (dio)'),
+            label: const Text('Lihat order disini (dio)'),
             backgroundColor: Colors.orange[400],
           ),
         ],
